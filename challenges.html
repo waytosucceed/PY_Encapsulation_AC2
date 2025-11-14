@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges</title>
+    <link rel="icon" type="image/x-icon" href="./logo/Logo_last.png">
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<style>
+    main{
+        /* width: 90%; */
+        /* grid-template-columns: repeat(1, 1fr);
+        display: flex; */
+        /* justify-content: center;
+        align-items: center; */
+
+    }
+</style>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Challenges
+        👉🏽<a href="https://colab.research.google.com/drive/1bgJl50QIqoOcjMrv3uowX7TyjI1P_Wtf?usp=sharing" target="_blank" class="button">Open Template</a>
+    </p>
+    <main style="width: 90%;">
+        <section id="activity2" style="margin-bottom: 2%;">
+            <h2>Challenge Activity 1: E-Voting System</h2>
+            <p>
+                Your goal is to create a secure E-Voting system where users can cast votes only once and results are calculated accurately. This system should be designed in a way to protect sensitive information like voter IDs and votes.
+
+<br><b>Here are the things you need to do:</b>
+
+            </p>
+            <p>
+                <b style="color: blueviolet;font-size: 1.3rem;">Step 1: Create the VotingSystem Class</b><br> Create a class named VotingSystem.
+                <div style="text-align: center;"><img width="28%" src="./images/Image_22.png" alt=""></div>
+            </p>
+          <p>
+            <b style="color: blueviolet;font-size: 1.3rem;">Step 2: Define the init() Method</b><br> Inside the class, define the <b>init()</b> method with parameter: self. Inside this method:
+            <ul style='font-size:1.2rem'>
+                <li>Create a private attribute <b>self.__voter_ids</b> and initialize it as an empty set using set().</li>
+                <li>Create a private attribute <b>self.__votes</b> and initialize it as a dictionary with two candidates: <b>{"Candidate X": 0, "Candidate Y": 0}</b>.</li>
+
+            </ul>
+            <div style="text-align: center;"><img width="45%" src="./images/Image_23.png" alt=""></div>
+          </p>
+          <p>
+            <b style="color: blueviolet;font-size: 1.3rem;">Step 3: Create the cast_vote() Method</b>
+            <ul style='font-size:1.2rem'>
+                <li>Define <b>cast_vote(self, voter_id, candidate)</b>.</li>
+                <li>If <b>voter_id </b>is already in <b>self.__voter_ids</b>, return <b>"Vote already cast. Duplicate votes are not allowed."</b></li>
+                <li>If <b>candidate </b>is not in <b>self.__votes</b>, return <b>"Invalid candidate. Please choose a valid option."</b></li>
+                <li>Otherwise, add <b>voter_id</b> to <b>self.__voter_ids</b> using <b>add()</b> method.</li>
+                <li>Increment the vote count for the candidate: <b>self.__votes[candidate] += 1</b>.</li>
+                <li>Return a success message: <b>f"Vote cast successfully for {candidate}."</b>.</li>
+            </ul>
+            <div style="text-align: center;"><img width="45%" src="./images/Image_24.png" alt=""></div>
+          </p>
+
+          <p>
+            <b style="color: blueviolet;font-size: 1.3rem;">Step 4: Create the display_results() Method</b>
+            <ul style='font-size:1.2rem'>
+                <li>Define <b>display_results(self)</b>.</li>
+                <li>Return <b>self.__votes</b> to show the current vote count for all candidates.</li>
+            </ul>
+            <div style="text-align: center;"><img width="45%" src="./images/Image_25.png" alt=""></div>
+          </p>
+
+          <p>
+            <b style="color: blueviolet;font-size: 1.3rem;">Step 5: Create Object of VotingSystem</b>
+            <ul style='font-size:1.2rem'>
+                <li>
+                    Create an object of the class:
+                    <ul style='font-size:1.2rem'>
+                        <li><b>system = VotingSystem()</b></li>
+                    </ul>
+                </li>
+            </ul>
+            <div style="text-align: center;"><img width="28%" src="./images/Image_26.png" alt=""></div>
+          </p>
+
+          <p>
+            <b style="color: blueviolet;font-size: 1.3rem;">Step 6: Call Methods to Test Using the created object:</b>
+            <ul style='font-size:1.2rem'>
+                <li>Call <b>system.cast_vote("V123", "Candidate X")</b> to cast first vote.</li>
+                <li>Call <b>system.cast_vote("V123", "Candidate X")</b> again with same voter ID to test duplicate prevention.</li>
+                <li>Call <b>system.cast_vote("V124", "Candidate Y")</b> to cast vote for another candidate.</li>
+                <li>Call <b>system.display_results()</b> to show the final vote count.</li>
+            </ul>
+            <div style="text-align: center;"><img width="50%" src="./images/Image_27.png" alt=""></div>
+          </p>
+            
+         
+        </section>
+        <section id="activity1">
+            <h2>Challenge Activity 2: Messaging App</h2>
+            <p style="font-size: 1.2rem;">
+                It's time to use your coding skills to develop a Secure Messaging App. Your task is to create a secure platform where users can register, send private messages, and view received messages.
+                <br><br>
+                Here are the things you need to do:                
+            </p>
+            
+            <p>
+                <b style="color: blueviolet;font-size: 1.3rem;">Step 1: Create the MessagingApp Class </b>
+<br>Create a class named MessagingApp.
+<div style="text-align: center;"><img width="28%" src="./images/Image_28.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;font-size: 1.3rem;">Step 2: Define the init() Method </b>
+<br>Inside the class, define the <b>init()</b> method with parameter: self. Inside this method:
+                <ul style='font-size:1.2rem'>
+                    <li>Create a private attribute <b>self.__users</b> and initialize it as an empty dictionary <b>{}</b>.</li>
+                    <li>Create a private attribute <b>self.__messages</b> and initialize it as an empty dictionary <b>{}</b>.</li>
+                </ul>
+                <div style="text-align: center;"><img width="30%" src="./images/Image_29.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;font-size: 1.3rem;">Step 3: Create the register_user() Method</b>
+                <ul style='font-size:1.2rem'>
+                    <li>Define <b>register_user(self, username, password)</b>.</li>
+                    <li>If <b>username</b> is already in <b>self.__users</b>, print <b>"User already exists."</b> and return.</li>
+                    <li>
+                        Otherwise, add the username and password to <b>self.__users: self.__users[username] = password</b>.
+                    </li>
+                    <li>Initialize an empty message list for the user: <b>self.__messages[username] = []</b>.</li>
+                    <li>Print a success message: <b>f"User {username} registered successfully."</b>.</li>
+                </ul>
+                <div style="text-align: center;"><img width="45%" src="./images/Image_30.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;font-size: 1.3rem;">Step 4: Create the send_message() Method</b>
+                <ul style='font-size:1.2rem'>
+                    <li>Define <b>send_message(self, sender, password, receiver, message)</b>.</li>
+                    <li>If <b>sender</b> is not in <b>self.__users</b> or <b>receiver</b> is not in <b>self.__users</b>, print <b>"Sender or receiver does not exist."</b> and return.</li>
+                    <li>If <b>self.__users[sender]</b> does not match <b>password</b>, print <b>"Invalid credentials."</b> and return.</li>
+                    <li>Append the message to receiver's message list: <b>self.__messages[receiver].append(f"From {sender}: {message}")</b>.</li>
+                    <li>Print a success message: <b>f"Message sent to {receiver}."</b>.</li>
+                </ul>
+                <div style="text-align: center;"><img width="45%" src="./images/Image_31.png" alt=""></div>
+            </p>
+
+            <p>
+              <b style="color: blueviolet;font-size: 1.3rem;">Step 5: Create the view_messages() Method</b>
+              <ul style='font-size:1.2rem'>
+                <li>Define <b>view_messages(self, username, password)</b>.</li>
+                <li>If <b>username</b> is not in <b>self.__users</b>, print <b>"User does not exist."</b> and return.</li>
+                <li>If <b>self.__users[username]</b> does not match <b>password</b>, print <b>"Invalid credentials."</b> and return.</li>
+                <li>Print all messages for the user: <b>print(self.__messages[username])</b>.</li>
+              </ul>
+              <div style="text-align: center;"><img width="45%" src="./images/Image_32.png" alt=""></div>   
+            </p>
+
+            <p>
+                <b style="color: blueviolet;font-size: 1.3rem;">Create Object of MessagingApp</b>
+                <ul style='font-size:1.2rem'>
+                    <li>
+                        Create an object of the class:
+                        <ul style='font-size:1.2rem'>
+                            <li><b>app = MessagingApp()</b></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div style="text-align: center;"><img width="28%" src="./images/Image_33.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;font-size: 1.3rem;">Step 7: Call Methods to Test Using the created object:</b>
+                <ul style='font-size:1.2rem'>
+                    <li>Call <b>app.register_user("Kapil", "password123")</b> to register first user.</li>
+                    <li>Call <b>app.register_user("Manoj", "securepass")</b> to register second user.</li>
+                    <li>Call <b>app.send_message("Kapil", "password123", "Manoj", "Hello Manoj!")</b> to send first message.</li>
+                    <li>Call <b>app.view_messages("Manoj", "securepass")</b> to view messages.</li>
+                    <li>Call <b>app.send_message("Kapil", "password123", "Manoj", "How are you?")</b> to send second message.</li>
+                    <li>Call <b>app.view_messages("Manoj", "securepass")</b> to view all messages.</li>
+                </ul>
+                <div style="text-align: center;"><img width="50%" src="./images/Image_34.png" alt=""></div>
+            </p>
+        </section>
+
+ 
+    </main>
+    
+    
+    
+    
+
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+    <br>
+
+    <script>
+        document.getElementById('show-answer-btn2').addEventListener('click', function() {
+        var img1 = document.getElementById('answer-img2');
+        var img3 = document.getElementById('answer-img3');
+        
+        if (img1.style.display === 'none' || img1.style.display === '') {
+            img1.style.display = 'block';
+            img3.style.display = 'block'; // Show answer-img3 as well
+            this.textContent = 'Hide Answer';
+        } else {
+            img1.style.display = 'none';
+            img3.style.display = 'none'; // Hide answer-img3 as well
+            this.textContent = 'Show Answer';
+        }
+    });
+        
+        document.addEventListener('DOMContentLoaded', function () {
+            for (let i = 1; i <= 1; i++) {
+                const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+                const img = document.getElementById('answer-img' + i);
+    
+                // Create the container div
+                const container = document.createElement('div');
+                container.classList.add('image-container');
+                img.parentNode.insertBefore(container, img);
+                container.appendChild(img);
+    
+                // Create the full-screen icon
+                const icon = document.createElement('span');
+                icon.classList.add('fullscreen-icon');
+                icon.innerHTML = '⛶';
+                icon.style.color = 'white'; 
+                icon.style.display = 'none'; // Initially hide the icon
+                container.appendChild(icon);
+    
+                // Event listener to show/hide image and icon
+                showAnswerBtn.addEventListener('click', function() {
+                    if (img.style.display === 'none' || img.style.display === '') {
+                        img.style.display = 'block';
+                        icon.style.display = 'block'; // Show the icon when the image is displayed
+                        this.textContent = 'Hide Code';
+                    } else {
+                        img.style.display = 'none';
+                        icon.style.display = 'none'; // Hide the icon when the image is hidden
+                        this.textContent = 'Show Code';
+                    }
+                });
+    
+                // Add full-screen functionality
+                icon.addEventListener('click', function () {
+                    openFullscreen(img.src);
+                });
+    
+                img.style.display = 'none'; // Initially hide the image
+            }
+        });
+    
+
+        function openFullscreen(imageSrc) {
+    let fullScreenWindow = window.open("");
+    fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+    fullScreenWindow.document.body.style.margin = "0";
+}
+    </script>
+</body>
+</html>
